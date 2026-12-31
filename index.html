@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Studio Jo | Joinville</title>
+<meta name="description" content="Studio Jo — Salão de beleza em Joinville. Serviços, localização e agendamento no WhatsApp.">
+<style>
+:root{--tinta:#141210;--papel:#faf7f2;--acento:#9a5b3c;--linha:#e3dcd2}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--papel);color:var(--tinta);line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header{padding:26px 0;border-bottom:1px solid var(--linha);position:sticky;top:0;background:var(--papel);z-index:9}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.marca{font-weight:600;letter-spacing:-.02em;font-size:18px}
+.marca span{color:var(--acento)}
+nav a{color:var(--tinta);text-decoration:none;font-size:14px;margin-left:22px;opacity:.65;transition:opacity .15s}
+nav a:hover{opacity:1}
+.hero{padding:88px 0 72px;border-bottom:1px solid var(--linha)}
+.olho{text-transform:uppercase;letter-spacing:.18em;font-size:11px;color:var(--acento);font-weight:600;margin-bottom:18px}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.04;letter-spacing:-.03em;font-weight:600;max-width:16ch;font-family:Georgia,'Times New Roman',serif}
+h1 em{font-style:italic;color:var(--acento)}
+.sub{margin-top:22px;font-size:17px;max-width:44ch;opacity:.7}
+.acoes{margin-top:34px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 26px;border-radius:999px;text-decoration:none;font-size:15px;font-weight:550;transition:transform .15s}
+.btn.p{background:var(--tinta);color:var(--papel)}
+.btn.s{border:1px solid var(--tinta);color:var(--tinta)}
+.btn:hover{transform:translateY(-2px)}
+.faixa{height:210px;background:linear-gradient(120deg,#9a5b3c1a,#00000008),repeating-linear-gradient(90deg,#0000000a 0 1px,transparent 1px 34px)}
+.fotos{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;border-bottom:1px solid var(--linha)}
+.fotos img{width:100%;height:260px;object-fit:cover;display:block;filter:saturate(1.02)}
+.fotos.uma{grid-template-columns:1fr}
+.fotos.uma img{height:380px}
+section{padding:72px 0;border-bottom:1px solid var(--linha)}
+h2{font-size:12px;text-transform:uppercase;letter-spacing:.16em;color:var(--acento);margin-bottom:30px;font-weight:600}
+.servicos{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:#fff;border:1px solid var(--linha);border-radius:14px;padding:24px}
+.card h3{font-size:16px;font-weight:600;margin-bottom:8px}
+.card p{font-size:14px;opacity:.68}
+.card .preco{display:block;margin-top:12px;font-size:13px;color:var(--acento);font-weight:600}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:34px}
+.info h3{font-size:11px;text-transform:uppercase;letter-spacing:.14em;opacity:.45;margin-bottom:10px}
+.info p{font-size:16px;white-space:pre-line}
+footer{padding:52px 0;font-size:13px;opacity:.55}
+@media(max-width:640px){.hero{padding:60px 0 52px}section{padding:54px 0}nav{display:none}.fotos img{height:150px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="marca">Studio <span>&middot;</span></div>
+  <nav><a href="#servicos">Serviços</a><a href="#fotos">Fotos</a><a href="#onde">Onde</a><a href="https://wa.me/554797623673?text=Oi%21%20Vi%20a%20p%C3%A1gina%20de%20voc%C3%AAs.">WhatsApp</a></nav>
+</div></header>
+<div class="hero"><div class="wrap">
+  <p class="olho">Salão de beleza &middot; Joinville</p>
+  <h1>A beleza de ser <em>você</em></h1>
+  <p class="sub">Um novo corte, uma nova cor, um momento só seu.</p>
+  <div class="acoes"><a class="btn p" href="https://wa.me/554797623673?text=Oi%21%20Vi%20a%20p%C3%A1gina%20de%20voc%C3%AAs.">Falar no WhatsApp</a><a class="btn s" href="#servicos">Ver serviços</a></div>
+</div></div>
+<div class="fotos" id="fotos"><img src="fotos/1.jpg" alt="" loading="lazy"><img src="fotos/2.jpg" alt="" loading="lazy"><img src="fotos/3.jpg" alt="" loading="lazy"></div>
+<section id="servicos"><div class="wrap"><h2>O que fazemos</h2><div class="servicos"><div class="card"><h3>Corte</h3><p>Corte com leitura de rosto, do clássico ao repicado.</p></div><div class="card"><h3>Coloração</h3><p>Cor, mecha e iluminado com diagnóstico antes de aplicar.</p></div><div class="card"><h3>Tratamento</h3><p>Hidratação, reconstrução e cronograma capilar montado na hora.</p></div><div class="card"><h3>Dia da noiva</h3><p>Penteado e maquiagem com teste marcado antes do evento.</p></div></div></div></section>
+<section id="onde"><div class="wrap"><h2>Onde estamos</h2><div class="info">
+  <div><h3>Endereço</h3><p>Joinville, SC</p></div>
+  <div><h3>Horário</h3><p>Consulte pelo WhatsApp</p></div>
+  <div><h3>Contato</h3><p>(47) 99762-3673</p></div>
+</div></div></section>
+<footer><div class="wrap"><p>Studio Jo &middot; Joinville</p></div></footer>
+</body>
+</html>
